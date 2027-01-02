@@ -11,7 +11,7 @@ I'm VP of Platform & Member Engagement at **[Embarc Collective](https://embarcco
 
 GitHub was new to me in early 2025. I made 643 contributions that year and more than 4,400 in 2026. No computer science degree, just AI alongside.
 
-**[fritzhand.com](https://www.fritzhand.com)** · [LinkedIn](https://www.linkedin.com/in/fritzhand/) · [Email](mailto:fritzhands@gmail.com) · [Book a call](https://calendly.com/jfritzhand)
+**[fritzhand.com](https://www.fritzhand.com)** · [LinkedIn](https://www.linkedin.com/in/fritzhand/) · [Email](mailto:fritzhands@gmail.com)
 
 ## Now, at Embarc Collective
 
@@ -147,7 +147,7 @@ Each one runs in the browser.
 
 ## Get in touch
 
-New to Tampa Bay, and glad to meet the people building here. Ask me about designing ecosystems, mentor networks, university innovation, social enterprise, or building real products with AI: [fritzhands@gmail.com](mailto:fritzhands@gmail.com), or [book a call](https://calendly.com/jfritzhand).
+New to Tampa Bay, and glad to meet the people building here. Ask me about designing ecosystems, mentor networks, university innovation, social enterprise, or building real products with AI: [fritzhands@gmail.com](mailto:fritzhands@gmail.com).
 
 <br>
 
