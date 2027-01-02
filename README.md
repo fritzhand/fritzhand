@@ -1,78 +1,120 @@
-<!--
-  Jeremy Fritzhand · GitHub Profile README
--->
-
-<!-- ════════════════════════ HEADER ════════════════════════ -->
-<div align="center">
-
-<img
-  src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=1C7270&center=true&vCenter=true&width=860&height=70&lines=Hi%2C%20I%27m%20Jeremy%20Fritzhand%20%F0%9F%91%8B%3BVP%20of%20Platform%20%26%20Member%20Engagement%20%40%20Embarc%20Collective%3BMapping%20startup%20communities%20in%203D%3BI%20build%20things%20that%20help%20others%20build%20things%3BBe%20good%20%C2%B7%20Do%20good%20%C2%B7%20Dream%20good%20%E2%9C%A8"
-  alt="Jeremy Fritzhand"
-/>
+<!-- The banner, icons and covers in assets/ come from fritzhand.com. The work list mirrors its src/data/open-source.ts. -->
 
 <p>
-  <a href="https://www.linkedin.com/in/fritzhand/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="https://fritzhand.com">
-    <img src="https://img.shields.io/badge/fritzhand.com-Visit-1C7270?style=flat&logo=safari&logoColor=white" alt="Website" />
-  </a>
-  &nbsp;
-  <a href="https://embarccollective.com">
-    <img src="https://img.shields.io/badge/Embarc_Collective-Tampa_Bay-F15A29?style=flat&logoColor=white" alt="Embarc Collective" />
-  </a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.jpg">
+  <img src="assets/banner-light.jpg" width="100%" alt="Jeremy Fritzhand. Building things that help others build things.">
+</picture>
 </p>
 
-</div>
+I'm VP of Platform & Member Engagement at **[Embarc Collective](https://embarccollective.com)**, the nonprofit startup hub in downtown Tampa. Before that: 500+ startups in Cincinnati, a university incubator in Ahmedabad, and hand-block prints shipped from Bagru to more than 50 countries.
 
-<!-- ════════════════════════ ABOUT ════════════════════════ -->
-## 👋 About Me
+GitHub was new to me in early 2025. I made 643 contributions that year and more than 4,400 in 2026. No computer science degree, just AI alongside.
 
-*Catalyzing individuals and organizations to create positive impact.*
+**[fritzhand.com](https://www.fritzhand.com)** · [LinkedIn](https://www.linkedin.com/in/fritzhand/) · [Email](mailto:fritzhands@gmail.com) · [Book a call](https://calendly.com/jfritzhand)
 
-I believe the world gets better when more people have the tools, support, and confidence to build things. So I build things, I help others build things, and sometimes I build the things that help others build things.
+## Now, at Embarc Collective
 
-I'm **VP of Platform & Member Engagement at [Embarc Collective](https://embarccollective.com)**, the startup hub in Downtown Tampa. 📍 Tampa Bay, by way of Ahmedabad, Bagru, and Cincinnati.
+The work is connecting founders with coaching, programs, partners and each other. Two public maps show who is building here:
 
-<br/>
+- **[Florida Startup Ecosystem Map](https://map.embarccollective.com)**: accelerators, investors, universities and programs across 13 regions, each linked to its source.
+- **[Embarc Member Map](https://community.embarccollective.com)**: Embarc's member companies by industry, as a turning globe, a world you walk through, or a finder for members who can do something for you.
 
-<!-- ════════════════════════ RECENT WORK ════════════════════════ -->
-## 🛠️ What I'm Building
+## New since October
 
-### 🌌 [The Nexus](https://wearenexus.xyz) · wearenexus.xyz
+<table>
+  <tr>
+    <td width="33%" valign="top"><a href="https://www.huggingforce.com/"><img src="assets/work/hugging-force.webp" alt="A spiral galaxy of Hugging Face models beside the headline: The open-model universe"></a><br><b><a href="https://www.huggingforce.com/">Hugging Force</a></b><br><sub>3D map</sub></td>
+    <td width="33%" valign="top"><a href="https://fritzhand.github.io/history-of-block-printing/"><img src="assets/work/history-of-block-printing.webp" alt="The Priest-King of Mohenjo-daro beside the question: was the Priest-King's carved cloak printed?"></a><br><b><a href="https://fritzhand.github.io/history-of-block-printing/">The Repeating Hand</a></b><br><sub>Data story</sub></td>
+    <td width="33%" valign="top"><a href="https://grab-the-turkey.vercel.app/"><img src="assets/work/grab-the-turkey.webp" alt="A game of Grab the Turkey seen from above, with players running through a house"></a><br><b><a href="https://grab-the-turkey.vercel.app/">Grab the Turkey</a></b><br><sub>Party game</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/fritzhand/embarc-studio-kit"><img src="assets/work/embarc-studio-kit.webp" alt="Frames from the studio kit's example founder video"></a><br><b><a href="https://github.com/fritzhand/embarc-studio-kit">Embarc Collective Studio kit</a></b><br><sub>Video tool</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/fritzhand/tour-overlay"><img src="assets/work/tour-overlay.webp" alt="A product tour's launcher card and a spotlight on one button"></a><br><b><a href="https://github.com/fritzhand/tour-overlay">tour-overlay</a></b><br><sub>Product tours</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/fritzhand/handmade-motion"><img src="assets/work/handmade-motion.webp" alt="A hand-drawn red ball bouncing on paper, with the word boing"></a><br><b><a href="https://github.com/fritzhand/handmade-motion">handmade-motion</a></b><br><sub>Animation toolkit</sub></td>
+  </tr>
+</table>
 
-A shared 3D universe where every startup community's map is a planet you can travel to. Each map runs on **[portfolio-map-3d](https://github.com/fritzhand/portfolio-map-3d)**, my open-source framework that turns an accelerator cohort, an incubator's members, a fund's portfolio, or a region's startups into a turning globe, a world you walk through, and a searchable directory. The network has seven maps so far, from Tampa to Ahmedabad. Build your own, and join with a one-file pull request.
+## Open-source work
 
-### 🏝️ [Embarc Member Map](https://community.embarccollective.com) · community.embarccollective.com
+Sorted by who it's for. Most of it shares the same habits: plain files, sources cited, and unknowns left blank instead of guessed.
 
-All **127** Embarc Collective member companies, sorted into **15** industry districts, plus our **18** coaches. You can explore them as a rotating globe or a campus you walk through, or use the provider finder to ask whether a member can do something for you. This is Embarc's planet in the Nexus.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/prints/bulb-dark.svg"><img align="left" width="56" src="assets/prints/bulb-light.svg" alt=""></picture>
 
-### 🚀 [Quickstart](https://fritzhand.github.io/quickstart/)
+### For founders
 
-Publish your first website by telling an AI agent what you want. You type or dictate, and Claude Code or Codex does the work. Five steps: a GitHub account, an agent, just enough Git, a starter to make your own, and GitHub Pages. It's written for people who have never shipped a site.
+Start a company, find funding, publish a first website.
 
-### 📚 [startup-stack](https://github.com/fritzhand/startup-stack)
+- **[startup-stack](https://fritzhand.github.io/startup-stack/)** ([code](https://github.com/fritzhand/startup-stack)): the documents every startup should have, compiled into a knowledge base an AI can actually read, with 19 prompts that run on top of it.
+- **[Quickstart](https://fritzhand.github.io/quickstart/)** ([code](https://github.com/fritzhand/quickstart)): publish your first website by telling an AI agent what you want. For people who have never opened a terminal.
+- **[startup-india-guide](https://fritzhand.github.io/startup-india-guide/)** ([code](https://github.com/fritzhand/startup-india-guide)): all 69 of the Government of India's central schemes for startups, searchable and comparable, with a scheme finder.
+- **[AI Dev](https://fritzhand.github.io/ai-dev/)** ([code](https://github.com/fritzhand/ai-dev)): a project-first course for learning to plan, build and ship with AI.
+- **[Open ONDC](https://fritzhand.github.io/open-ondc/)** ([code](https://github.com/fritzhand/open-ondc)): an unofficial guide to ONDC, with its specifications, open-source repos and news in one searchable place.
+- **[Startup Landing Kit](https://github.com/fritzhand/geo-landing-page)**: an Astro landing-page template built for search engines and for citation by AI answer engines.
 
-The documents every startup should have, compiled into a knowledge base an AI can actually read. Put your deck, research, and call notes in one folder. One prompt turns them into a ten-section stack, and 19 more prompts run on top of it: the pitch deck, the list of 100, unit economics, the weekly recap. It's plain markdown, needs no code, and works with any AI that can read your files. **[Read it as a site →](https://fritzhand.github.io/startup-stack/)**
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/prints/door-dark.svg"><img align="left" width="56" src="assets/prints/door-light.svg" alt=""></picture>
 
-<sub>All four share the same habits: open source, plain files, every fact keeps its source, and unknowns stay blank instead of guessed.</sub>
+### For startup communities
 
-<br/>
+For incubators, universities and the people who run programs.
 
-<!-- ════════════════════════ HISTORY ════════════════════════ -->
-## 🛤️ How I Got Here
+- **[The Nexus](https://wearenexus.xyz)** ([code](https://github.com/fritzhand/portfolio-map-3d)): company maps you can walk through, joined in one 3D universe. The framework turns any cohort, membership or portfolio into a map, and a one-file pull request adds yours.
+- **[Open Innovation Stack](https://fritzhand.github.io/open-innovation-stack/)** ([code](https://github.com/fritzhand/open-innovation-stack)): a public proposal for shared infrastructure across founders, incubators, universities, mentors, facilities and funders.
+- **[stack-kb](https://github.com/fritzhand/stack-kb)**: a clone-and-own knowledge base for any function of any organization, prepared by interview before it holds a single document.
+- **[pressroom](https://fritzhand.github.io/pressroom/)** ([code](https://github.com/fritzhand/pressroom)): turn members' ten-minute logs into a newsletter, social posts and branded posters, with one approver before anything ships.
+- **[Event Website Template](https://github.com/fritzhand/event-website-template)**: a React and Tailwind starter for event sites, with the agenda, speakers, sponsors and FAQ kept in content files.
 
-Over the years I've built startup incubators, an artisan enterprise, a peace-tech platform, and AI tools.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/prints/map-dark.svg"><img align="left" width="56" src="assets/prints/map-light.svg" alt=""></picture>
 
-- 🧵 &nbsp;Co-founded **Bagru Textiles**, now **[Studio Bagru](https://studiobagru.com)**. For fifteen years it has connected Rajasthan's hand block printing artisans to global markets.
-- 🕊️ &nbsp;Founded **[PeaceRise](https://peacerise.app)**, a peace-tech platform that grew to 200+ partners across 26 countries.
-- 🌱 &nbsp;Director of Startup Services at **Alloy Growth Lab** in Greater Cincinnati.
-- 🏛️ &nbsp;CEO of **VentureStudio**, the innovation and incubation platform at **Ahmedabad University**.
+### City guides and histories
+
+Places, crafts and ideas, with the sources cited.
+
+- **[Tampa Bay Chartbook](https://fritzhand.github.io/visit-tampa-bay/)** ([code](https://github.com/fritzhand/visit-tampa-bay)): where to stay, what to see, what's on and where the history happened, every entry linked to its source.
+- **[Cincy Week](https://fritzhand.github.io/cincy-week/)** ([code](https://github.com/fritzhand/cincy-week)): Cincinnati's first week of October 2026 in one guide, from Art Week and StartupCincy Week to BLINK and FotoFocus.
+- **[Downtown Tampa](https://fritzhand.github.io/history-of-tampa/)** ([code](https://github.com/fritzhand/history-of-tampa)): two hundred years, from Fort Brooke to Water Street, in maps, charts and archival photos.
+- **[The Repeating Hand](https://fritzhand.github.io/history-of-block-printing/)** ([code](https://github.com/fritzhand/history-of-block-printing)): a history of block printing in open data, built around one question: was the Priest-King of Mohenjo-daro's carved cloak printed?
+- **[Indigo: The Blue That Dyed the World](https://fritzhand.github.io/history-of-indigo/)** ([code](https://github.com/fritzhand/history-of-indigo)): six thousand years of indigo, from dyed cotton at Huaca Prieta to the denim mill.
+- **[Who Writes the Terms?](https://fritzhand.github.io/history-of-privacy/)** ([code](https://github.com/fritzhand/history-of-privacy)): a history of privacy, from a physician's oath to IEEE 7012 and AI agents that act for people.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/prints/clapper-dark.svg"><img align="left" width="56" src="assets/prints/clapper-light.svg" alt=""></picture>
+
+### Studio tools
+
+Make decks, posts, films and product tours in your own brand.
+
+- **[Collateral builder](https://github.com/fritzhand/collateral-builder)**: on-brand posts, stories, slides, flyers and one-pagers, made by telling an AI agent what you want.
+- **[site2deck](https://fritzhand.github.io/site2deck/)** ([code](https://github.com/fritzhand/site2deck)): turn any company website into a branded, offline, single-file slide deck, or a printable A4 proposal.
+- **[Embarc Collective Studio kit](https://github.com/fritzhand/embarc-studio-kit)**: turn one recorded conversation into a founder video, short clips and the posts to go with them.
+- **[handmade-motion](https://github.com/fritzhand/handmade-motion)**: animation that doesn't look generated, with hand-drawn plans, paper and ink textures, and exports for every platform.
+- **[tour-overlay](https://github.com/fritzhand/tour-overlay)**: product tours for websites and web apps, with a spotlight, captions and an optional voice.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/prints/die-dark.svg"><img align="left" width="56" src="assets/prints/die-light.svg" alt=""></picture>
+
+### Games and 3D
+
+Made to be played with.
+
+- **[Hugging Force](https://www.huggingforce.com/)** ([code](https://github.com/fritzhand/hugging-force)): the Hugging Face Hub as a galaxy you can fly through. Every star is a model, with everything built on it in orbit.
+- **[Grab the Turkey](https://grab-the-turkey.vercel.app/)** ([code](https://github.com/fritzhand/grab-the-turkey)): a party game for one room full of people, played on phones. Give it a floor plan and it happens in your house.
+- **[Sellbird Sky](https://sellbird-3js.vercel.app/)** ([code](https://github.com/fritzhand/sellbird-3js)): fly a swallow over painted rooftops and eat every email before the 90 seconds run out.
+
+There's more on the site: [websites, maps and AI tools](https://www.fritzhand.com/digital-products/) built with the people who need them, and [the white room](https://www.fritzhand.com/world/), all of this work as a library you can walk around in.
+
+## From a goat farm to Tampa Bay
+
+- **2008, Ohio.** A goat farm with my family. Real animals, real chores, real customers.
+- **2010, Bagru.** The year before, a college trip had stopped in this village of block printers. I moved there, and we named a company after it: Bagru Textiles.
+- **2016, back to the village.** [Studio Bagru](https://studiobagru.com), started with Anup Chhipa, shipped to more than 50 countries.
+- **2022, Cincinnati.** Director of Startup Services at Alloy Growth Lab: 500+ startups, 8,000+ hours of coaching. [PeaceRise](https://peacerise.global) started here too, now with 200+ partners in 26 countries.
+- **2025, Ahmedabad.** CEO of VentureStudio, Ahmedabad University's incubator. It's also where the GitHub graph turned green.
+- **2026, Tampa Bay.** Embarc Collective, since August. The work is the same: start with what people know, and help them build something of their own.
+
+[Watch the film](https://www.fritzhand.com/#film) (1 min 56 sec) or read [the full story as a deck](https://www.fritzhand.com/me).
 
 <details>
-<summary>📖 &nbsp;<b>The full story: a four-part series I wrote on LinkedIn</b></summary>
-<br/>
+<summary>Four essays on the way here</summary>
+<br>
 
 1. [Conscious Commerce: From College Grad to Social Entrepreneur](https://www.linkedin.com/pulse/conscious-commerce-from-college-grad-social-jeremy-fritzhand/)
 2. [Crafting a Sustainable Legacy: Studio Bagru's Journey Across Continents](https://www.linkedin.com/pulse/crafting-sustainable-legacy-studio-bagrus-journey-across-fritzhand/)
@@ -81,54 +123,37 @@ Over the years I've built startup incubators, an artisan enterprise, a peace-tec
 
 </details>
 
-<br/>
+## Talks
 
-<!-- ════════════════════════ PHILOSOPHY ════════════════════════ -->
-## 🧘 Be Good · Do Good · Dream Good
+Each one runs in the browser.
 
-> *"Go to the people. Live with them. Learn from them. Love them. Start with what they know. Build with what they have. But with the best leaders, when the work is done, the task accomplished, the people will say 'We have done this ourselves.'"*
-> — **Lao Tzu**
+- **[From Idea to Product](https://www.fritzhand.com/decks/ieee-idea-to-product.html)**: for the IEEE Computer Society in Tampa, October 2026.
+- **[The Year the Graph Turned Green](https://www.fritzhand.com/decks/iitgn-ecell-talk.html)**: for first-year students at IIT Gandhinagar.
+- **[AI-Native Ways of Working](https://www.fritzhand.com/decks/ondc-workshop-full-public.html)**: a hands-on AI workshop for ONDC teams.
 
-| 🪷 Be Good | 🤲 Do Good | 🌏 Dream Good |
-|---|---|---|
-| *The inner work.* Clarity, discipline, and honesty. You can't lead or build well when you're running on empty. | *The outer work.* Service, contribution, and community. Values only matter once they show up in action. | *The long work.* Leaving systems better than you found them: more peaceful, more inclusive, and better at creating opportunity. |
+## Working principles
 
-<br/>
+<table>
+  <tr>
+    <td width="33%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/prints/be-good-dark.svg"><img width="64" src="assets/prints/be-good-light.svg" alt=""></picture><br><b>Be good</b><br>Clarity, discipline, honesty. You cannot lead well from a depleted place.</td>
+    <td width="33%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/prints/do-good-dark.svg"><img width="64" src="assets/prints/do-good-light.svg" alt=""></picture><br><b>Do good</b><br>Service and contribution. Values only matter when they show up in action.</td>
+    <td width="33%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/prints/dream-good-dark.svg"><img width="64" src="assets/prints/dream-good-light.svg" alt=""></picture><br><b>Dream good</b><br>Leave systems more peaceful, inclusive and capable than you found them.</td>
+  </tr>
+</table>
 
-<!-- ════════════════════════ CONNECT ════════════════════════ -->
-## 🤝 Let's Connect
+> "Go to the people. Live with them. Learn from them. Start with what they know. Build with what they have. But with the best leaders, when the work is done, the people will say 'We have done this ourselves.'"
+>
+> Lao Tzu
+
+## Get in touch
+
+New to Tampa Bay, and glad to meet the people building here. Ask me about designing ecosystems, mentor networks, university innovation, social enterprise, or building real products with AI: [fritzhands@gmail.com](mailto:fritzhands@gmail.com), or [book a call](https://calendly.com/jfritzhand).
+
+<br>
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/fritzhand/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:fritzhands@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-<a href="https://fritzhand.com">
-  <img src="https://img.shields.io/badge/fritzhand.com-1C7270?style=for-the-badge&logo=safari&logoColor=white" alt="Website" />
-</a>
-<a href="https://calendly.com/jfritzhand">
-  <img src="https://img.shields.io/badge/Calendly-Book_a_call-006BFF?style=for-the-badge&logo=calendly&logoColor=white" alt="Calendly" />
-</a>
-
-<br/><br/>
-
-[The Nexus](https://wearenexus.xyz) · [Embarc Member Map](https://community.embarccollective.com) · [Quickstart](https://fritzhand.github.io/quickstart/) · [startup-stack](https://fritzhand.github.io/startup-stack/) · [Embarc Collective](https://embarccollective.com)
-
-</div>
-
-<br/>
-
-<!-- ════════════════════════ FOOTER ════════════════════════ -->
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,12,18&height=120&section=footer" alt="footer" width="100%" />
-
-<i>The form keeps changing. The intention doesn't. ✨</i>
-
-<br/><br/>
+<i>The form keeps changing. The intention doesn't.</i>
 
 <sub>🚚 HORN OK PLEASE</sub>
 
